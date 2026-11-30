@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Letra N: dos montantes en azul eléctrico y diagonal en cian. -->
+    <path
+        android:fillColor="#1E6BFF"
+        android:pathData="M36,34 H44 V74 H36 Z" />
+    <path
+        android:fillColor="#1E6BFF"
+        android:pathData="M64,34 H72 V74 H64 Z" />
+    <path
+        android:fillColor="#00E5FF"
+        android:pathData="M36,34 L44,34 L72,74 L64,74 Z" />
+</vector>

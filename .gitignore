@@ -1,0 +1,23 @@
+# Gradle / Android
+.gradle/
+build/
+local.properties
+captures/
+.cxx/
+*.apk
+*.aab
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Secretos: nunca versionar claves de firma
+*.keystore
+*.jks
+keystore.properties
+nanovm-debug-keystore-secrets.txt
+
+# SO
+.DS_Store
+Thumbs.db
