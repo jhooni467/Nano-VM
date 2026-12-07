@@ -1,7 +1,7 @@
 # Versiones verificadas en noviembre de 2026 (ver docs/E0-versiones.md).
 [versions]
 agp = "9.4.0"
-kotlin = "2.4.21"
+kotlin = "2.5.0"
 composeBom = "2026.11.00"
 activityCompose = "1.13.0"
 junit = "4.13.2"
